@@ -61,6 +61,10 @@ function App() {
       path: "/SellerForm/Accountdetail/dashboard/serviceform",
       element: <ServiceForm />,
     },
+    {
+      path: "/SellerForm/Accountdetail/dashboard/serviceform",
+      element: <ServiceForm />,
+    }
   ];
   let routesElement = useRoutes(routesArray);
   return (
